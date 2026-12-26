@@ -15,6 +15,14 @@ Get the ZIP for your platform from the [v0.6 release](https://github.com/StepPho
 
 **Ready to install: no Python, terminal commands, extracted RomFS, or builder needed.** You need your own installed Japanese game. Download only one ZIP. The automatic Source code archives are not the recommended mod download.
 
+## English screenshots
+
+Screenshots from the English translation playtests. Individual builds may differ.
+
+<a href="screenshots/main-menu.png"><img src="screenshots/main-menu.png" alt="Main menu" width="48%"></a> <a href="screenshots/story-dialogue.png"><img src="screenshots/story-dialogue.png" alt="Story dialogue" width="48%"></a>
+
+<a href="screenshots/communication-menu.png"><img src="screenshots/communication-menu.png" alt="Communication menu" width="48%"></a> <a href="screenshots/wild-liger-versus-gilraptor.png"><img src="screenshots/wild-liger-versus-gilraptor.png" alt="Wild Liger versus Gilraptor" width="48%"></a>
+
 ## Install in Eden
 
 1. Save and stop the game. Disable the previous translation mod, if present.
